@@ -1,0 +1,48 @@
+{
+  "name": "ledgerLouis-v2-frontend",
+  "type": "module",
+  "private": true,
+  "author": {
+    "name": "William Chormiak",
+    "url": "https://github.com/Chormiak"
+  },
+  "description": "Frontend of LedgerLouis v2, an independent implementation of the LedgerLouis financial management system.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Chormiak/ledgerlouis-v2-frontend.git"
+  },
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxt/eslint": "^1.17.0",
+    "@nuxt/ui": "^4.13.1",
+    "@tiptap/core": "^3.35.1",
+    "@tiptap/extension-bubble-menu": "^3.35.1",
+    "@tiptap/extension-code": "^3.35.1",
+    "@tiptap/extension-collaboration": "^3.35.1",
+    "@tiptap/extension-drag-handle": "^3.35.1",
+    "@tiptap/extension-drag-handle-vue-3": "^3.35.1",
+    "@tiptap/extension-floating-menu": "^3.35.1",
+    "@tiptap/extension-horizontal-rule": "^3.35.1",
+    "@tiptap/extension-image": "^3.35.1",
+    "@tiptap/extension-mention": "^3.35.1",
+    "@tiptap/extension-node-range": "^3.35.1",
+    "@tiptap/extension-placeholder": "^3.35.1",
+    "@tiptap/markdown": "^3.35.1",
+    "@tiptap/pm": "^3.35.1",
+    "@tiptap/starter-kit": "^3.35.1",
+    "@tiptap/suggestion": "^3.35.1",
+    "@tiptap/vue-3": "^3.35.1",
+    "eslint": "^10.16.0",
+    "nuxt": "^4.7.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3",
+    "vue": "^3.5.46",
+    "vue-router": "^5.5.3"
+  }
+}
